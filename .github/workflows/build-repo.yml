@@ -1,0 +1,72 @@
+name: Build and Deploy F-Droid Repo
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'repo/*.apk'
+      - 'config.yml'
+      - '.github/workflows/build-repo.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install fdroidserver & dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fdroidserver apksigner
+
+      - name: Decode Keystore
+        env:
+          KEYSTORE_B64: ${{ secrets.FDROID_KEYSTORE_BASE64 }}
+        run: |
+          echo "$KEYSTORE_B64" | base64 --decode > keystore.jks
+
+      - name: Append signing config
+        env:
+          KS_PASS: ${{ secrets.FDROID_KEYSTORE_PASS }}
+          KEY_ALIAS: ${{ secrets.FDROID_KEY_ALIAS }}
+          KEY_PASS: ${{ secrets.FDROID_KEY_PASS }}
+        run: |
+          cat <<EOF >> config.yml
+          keystore: $(pwd)/keystore.jks
+          keystorepass: "$KS_PASS"
+          repo_keyalias: "$KEY_ALIAS"
+          keypass: "$KEY_PASS"
+          EOF
+
+      - name: Update F-Droid index
+        run: |
+          fdroid update --create-metadata --pretty --clean
+
+      - name: Clean up sensitive files & prepare public dir
+        run: |
+          rm -f keystore.jks config.yml
+          mkdir -p _site/repo
+          cp -r repo/* _site/repo/
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
