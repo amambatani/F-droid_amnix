@@ -1,0 +1,213 @@
+{
+  "repo": {
+    "name": {
+      "en-US": "Amnix F-Droid Repo"
+    },
+    "description": {
+      "en-US": "Self-hosted F-Droid repository for Amnix Android apps."
+    },
+    "icon": {
+      "en-US": {
+        "name": "/icons/icon.png",
+        "sha256": "eac5d90c1c7345bf2727179133aac86808d441f418e292db6434edbe96544f5f",
+        "size": 845
+      }
+    },
+    "address": "https://amambatani.github.io/F-droid_amnix/repo",
+    "timestamp": 1798672720000,
+    "categories": {
+      "F-droid_amnix": {
+        "name": {
+          "en-US": "F-droid_amnix"
+        }
+      }
+    }
+  },
+  "packages": {
+    "2255e18a77a7bf3299bce09715490d213c8cafe7c6d41e2b2169340552e4eb3b": {
+      "metadata": {
+        "added": 1798672720000,
+        "categories": [
+          "F-droid_amnix"
+        ],
+        "lastUpdated": 1798672720000,
+        "name": {
+          "en-US": "icon"
+        }
+      },
+      "versions": {
+        "2255e18a77a7bf3299bce09715490d213c8cafe7c6d41e2b2169340552e4eb3b": {
+          "added": 1798672720000,
+          "file": {
+            "name": "/icon.png",
+            "sha256": "2255e18a77a7bf3299bce09715490d213c8cafe7c6d41e2b2169340552e4eb3b",
+            "size": 3613935
+          },
+          "manifest": {
+            "versionName": "2255e18",
+            "versionCode": 0
+          }
+        }
+      }
+    },
+    "com.amnix.allopay": {
+      "metadata": {
+        "added": 1798672718000,
+        "categories": [
+          "F-droid_amnix"
+        ],
+        "lastUpdated": 1798672718000,
+        "name": {
+          "en-US": "AlloPay"
+        },
+        "preferredSigner": "387495723b4aad22420a87f2e7977d3a0ad7fbfeecff4501434bb04b71af78e3"
+      },
+      "versions": {
+        "c6599f0df9a9f3b6c3bb91f92ad841361f1b7c37b50df6be578ad909ae4ca2a6": {
+          "added": 1798672718000,
+          "file": {
+            "name": "/allopay.apk",
+            "sha256": "c6599f0df9a9f3b6c3bb91f92ad841361f1b7c37b50df6be578ad909ae4ca2a6",
+            "size": 4349694
+          },
+          "manifest": {
+            "versionName": "4.3",
+            "versionCode": 7,
+            "usesSdk": {
+              "minSdkVersion": 24,
+              "targetSdkVersion": 34
+            },
+            "signer": {
+              "sha256": [
+                "387495723b4aad22420a87f2e7977d3a0ad7fbfeecff4501434bb04b71af78e3"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.CAMERA"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "com.amnix.allopay.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "com.amnix.gridlauncher": {
+      "metadata": {
+        "added": 1798672719000,
+        "categories": [
+          "F-droid_amnix"
+        ],
+        "lastUpdated": 1798672719000,
+        "name": {
+          "en-US": "Grid Launcher"
+        },
+        "preferredSigner": "387495723b4aad22420a87f2e7977d3a0ad7fbfeecff4501434bb04b71af78e3"
+      },
+      "versions": {
+        "aee95ae0f7a205029d2036e882c14b7e1cc456a50a8723c6ef1f10081eed5e11": {
+          "added": 1798672719000,
+          "file": {
+            "name": "/gridlauncher.apk",
+            "sha256": "aee95ae0f7a205029d2036e882c14b7e1cc456a50a8723c6ef1f10081eed5e11",
+            "size": 1855679
+          },
+          "manifest": {
+            "versionName": "2.2",
+            "versionCode": 15,
+            "usesSdk": {
+              "minSdkVersion": 24,
+              "targetSdkVersion": 34
+            },
+            "signer": {
+              "sha256": [
+                "387495723b4aad22420a87f2e7977d3a0ad7fbfeecff4501434bb04b71af78e3"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_COARSE_LOCATION"
+              },
+              {
+                "name": "android.permission.QUERY_ALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.REQUEST_DELETE_PACKAGES"
+              },
+              {
+                "name": "com.amnix.gridlauncher.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "com.amnix.lecue": {
+      "metadata": {
+        "added": 1798672720000,
+        "categories": [
+          "F-droid_amnix"
+        ],
+        "lastUpdated": 1798672720000,
+        "name": {
+          "en-US": "Lecue"
+        },
+        "preferredSigner": "387495723b4aad22420a87f2e7977d3a0ad7fbfeecff4501434bb04b71af78e3"
+      },
+      "versions": {
+        "c6e3df818f06924562480fe4e45b0f81b9ec8825fe5f90f66e03483c20e0ed82": {
+          "added": 1798672720000,
+          "file": {
+            "name": "/lecue.apk",
+            "sha256": "c6e3df818f06924562480fe4e45b0f81b9ec8825fe5f90f66e03483c20e0ed82",
+            "size": 2475713
+          },
+          "manifest": {
+            "versionName": "1.8",
+            "versionCode": 9,
+            "usesSdk": {
+              "minSdkVersion": 24,
+              "targetSdkVersion": 34
+            },
+            "signer": {
+              "sha256": [
+                "387495723b4aad22420a87f2e7977d3a0ad7fbfeecff4501434bb04b71af78e3"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.SCHEDULE_EXACT_ALARM"
+              },
+              {
+                "name": "android.permission.USE_EXACT_ALARM"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "com.amnix.lecue.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

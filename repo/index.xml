@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<fdroid>
+	<repo icon="icon.png" name="Amnix F-Droid Repo" pubkey="3082035f30820247a00302010202040c7f4f63300d06092a864886f70d01010b0500305f310b3009060355040613026b65310d300b060355040813046e756c6c310d300b060355040713046e756c6c310d300b060355040a13046e756c6c310d300b060355040b13046e756c6c311430120603550403130b416d616e69204e79616b693020170d3236313233303232303333345a180f32303534303531373232303333345a305f310b3009060355040613026b65310d300b060355040813046e756c6c310d300b060355040713046e756c6c310d300b060355040a13046e756c6c310d300b060355040b13046e756c6c311430120603550403130b416d616e69204e79616b6930820122300d06092a864886f70d01010105000382010f003082010a0282010100c3c081840058c7ed9b99d4c419a734b570ac019b31f97c5ea70f55f9844d6532bf28b111c05f7e4b26d234dd4d565d6e25df1c9c0a6de8625cc7736bf22601c8f8e2d7da008397ec1c5a7aaa95a7da11f3e85b7841c0327252858a43a1224c88462b66740d41c76f963c910c68074145c4ddce22cf339f966eaca790eb5e5d4030e90ad52837fbbb45511f21e6e46e120b0747cc13c5c0b8887ebbe6e20be949e2f1fe5d566c70def071d3a46f90497cb493f385384b124a5f6a8e32b868d82abba4ed6f442cf88e9886c6777491a9f2295b3826f36f7ce522cd9c8f773e2b0466fb208a7fcd043c309eb494c17e8c7e7a3465dd8b21f3be37a819047a322f1f0203010001a321301f301d0603551d0e04160414e006a20ddc33db919f71eb00f7d550faecf13333300d06092a864886f70d01010b0500038201010097d804b42c90b2552742cd885e7b667591d62f3c4b390de47b89799dd1a7fa01273a0b1c65963a6e7e5f92947d31f2c959a3ce0d344707376bb394fab17e2fb8316bf2d3325ff433830703dff7628f3e97f74c356477a4a7e2a210ee988eb6f396f732e67e8a002c51e598b1bbabfb5896318b5602aadf0ec14f15b63b0ad78b02b99476e8b1a18554f4b91d4dc5678b94f7c743a3affff68872de1182ea261c0cc648629cae1c1201e51772ce1e8ba5acd8914ab6c73763fadc8bebe0495e707d550aae218215bea49f305dbd97a3483cf6d801bed725226e5fc0893f981da2d03aaadbdacd509d7a1610edf6b7a497c1972fe5897059f218726a76fd137aa7" timestamp="1798672720" url="https://amambatani.github.io/F-droid_amnix/repo" version="20002">
+		<description>Self-hosted F-Droid repository for Amnix Android apps.</description>
+	</repo>
+	<application id="com.amnix.allopay">
+		<id>com.amnix.allopay</id>
+		<added>2026-12-30</added>
+		<lastupdated>2026-12-30</lastupdated>
+		<name>AlloPay</name>
+		<summary></summary>
+		<desc>No description available</desc>
+		<license>Unknown</license>
+		<categories>F-droid_amnix</categories>
+		<category>F-droid_amnix</category>
+		<web></web>
+		<source></source>
+		<tracker></tracker>
+		<marketversion></marketversion>
+		<marketvercode>2147483647</marketvercode>
+		<package>
+			<version>4.3</version>
+			<versioncode>7</versioncode>
+			<apkname>allopay.apk</apkname>
+			<hash type="sha256">c6599f0df9a9f3b6c3bb91f92ad841361f1b7c37b50df6be578ad909ae4ca2a6</hash>
+			<size>4349694</size>
+			<sdkver>24</sdkver>
+			<targetSdkVersion>34</targetSdkVersion>
+			<added>2026-12-30</added>
+			<sig>0ddbf63f1f80790ec1b16d0846b66a77</sig>
+			<permissions>CAMERA,INTERNET,POST_NOTIFICATIONS,com.amnix.allopay.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+		</package>
+	</application>
+	<application id="com.amnix.gridlauncher">
+		<id>com.amnix.gridlauncher</id>
+		<added>2026-12-30</added>
+		<lastupdated>2026-12-30</lastupdated>
+		<name>Grid Launcher</name>
+		<summary></summary>
+		<desc>No description available</desc>
+		<license>Unknown</license>
+		<categories>F-droid_amnix</categories>
+		<category>F-droid_amnix</category>
+		<web></web>
+		<source></source>
+		<tracker></tracker>
+		<marketversion></marketversion>
+		<marketvercode>2147483647</marketvercode>
+		<package>
+			<version>2.2</version>
+			<versioncode>15</versioncode>
+			<apkname>gridlauncher.apk</apkname>
+			<hash type="sha256">aee95ae0f7a205029d2036e882c14b7e1cc456a50a8723c6ef1f10081eed5e11</hash>
+			<size>1855679</size>
+			<sdkver>24</sdkver>
+			<targetSdkVersion>34</targetSdkVersion>
+			<added>2026-12-30</added>
+			<sig>0ddbf63f1f80790ec1b16d0846b66a77</sig>
+			<permissions>ACCESS_COARSE_LOCATION,INTERNET,QUERY_ALL_PACKAGES,REQUEST_DELETE_PACKAGES,com.amnix.gridlauncher.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+		</package>
+	</application>
+	<application id="com.amnix.lecue">
+		<id>com.amnix.lecue</id>
+		<added>2026-12-30</added>
+		<lastupdated>2026-12-30</lastupdated>
+		<name>Lecue</name>
+		<summary></summary>
+		<desc>No description available</desc>
+		<license>Unknown</license>
+		<categories>F-droid_amnix</categories>
+		<category>F-droid_amnix</category>
+		<web></web>
+		<source></source>
+		<tracker></tracker>
+		<marketversion></marketversion>
+		<marketvercode>2147483647</marketvercode>
+		<package>
+			<version>1.8</version>
+			<versioncode>9</versioncode>
+			<apkname>lecue.apk</apkname>
+			<hash type="sha256">c6e3df818f06924562480fe4e45b0f81b9ec8825fe5f90f66e03483c20e0ed82</hash>
+			<size>2475713</size>
+			<sdkver>24</sdkver>
+			<targetSdkVersion>34</targetSdkVersion>
+			<added>2026-12-30</added>
+			<sig>0ddbf63f1f80790ec1b16d0846b66a77</sig>
+			<permissions>POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,SCHEDULE_EXACT_ALARM,USE_EXACT_ALARM,VIBRATE,com.amnix.lecue.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+		</package>
+	</application>
+</fdroid>

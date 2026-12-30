@@ -1,0 +1,64 @@
+{
+  "/etc/issue.net": "Ubuntu 26.04.1 LTS",
+  "antiFeatures": {},
+  "apksigner": "/usr/bin/apksigner",
+  "archivePolicy0": [],
+  "commandLine": [
+    "/usr/bin/fdroid update",
+    "--create-metadata",
+    "--pretty",
+    "--clean"
+  ],
+  "disabled": [],
+  "endTimestamp": 1798672729484,
+  "failedBuilds": {},
+  "fdroiddata": {
+    "commitId": "1732493fb4ea9f20841aa84af540c2b1b9add3dc",
+    "isDirty": true,
+    "modifiedFiles": [
+      ".github/workflows/build-repo.yml",
+      "config.yml"
+    ],
+    "untrackedFiles": [
+      "metadata/2255e18a77a7bf3299bce09715490d213c8cafe7c6d41e2b2169340552e4eb3b.yml",
+      "metadata/com.amnix.allopay.yml",
+      "metadata/com.amnix.gridlauncher.yml",
+      "metadata/com.amnix.lecue.yml",
+      "repo/icons/icon.png",
+      "repo/index.xml",
+      "repo/status/running.json",
+      "tmp/apkcache.json"
+    ]
+  },
+  "jarsigner": "/usr/lib/jvm/default-java/bin/jarsigner",
+  "keytool": "/usr/lib/jvm/default-java/bin/keytool",
+  "needsUpdate": [
+    "2255e18a77a7bf3299bce09715490d213c8cafe7c6d41e2b2169340552e4eb3b",
+    "com.amnix.allopay",
+    "com.amnix.gridlauncher",
+    "com.amnix.lecue"
+  ],
+  "noPackages": [
+    "2255e18a77a7bf3299bce09715490d213c8cafe7c6d41e2b2169340552e4eb3b",
+    "com.amnix.allopay",
+    "com.amnix.gridlauncher",
+    "com.amnix.lecue"
+  ],
+  "noUpdateCheck": [
+    "2255e18a77a7bf3299bce09715490d213c8cafe7c6d41e2b2169340552e4eb3b",
+    "com.amnix.allopay",
+    "com.amnix.gridlauncher",
+    "com.amnix.lecue"
+  ],
+  "stages": {
+    "delete_disabled_builds": 1798672716860,
+    "index.make repo": 1798672720395,
+    "prepare_apps repo": 1798672720391,
+    "process_apks": 1798672716865,
+    "read_added_date_from_all_apks": 1798672720389,
+    "remove_apks": 1798672720388,
+    "scan_repo_files": 1798672720373
+  },
+  "startTimestamp": 1798661916000,
+  "subcommand": "update"
+}
