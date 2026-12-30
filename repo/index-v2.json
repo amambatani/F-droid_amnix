@@ -14,7 +14,7 @@
       }
     },
     "address": "https://amambatani.github.io/F-droid_amnix/repo",
-    "timestamp": 1798672720000,
+    "timestamp": 1798674727000,
     "categories": {
       "F-droid_amnix": {
         "name": {
@@ -24,32 +24,6 @@
     }
   },
   "packages": {
-    "2255e18a77a7bf3299bce09715490d213c8cafe7c6d41e2b2169340552e4eb3b": {
-      "metadata": {
-        "added": 1798672720000,
-        "categories": [
-          "F-droid_amnix"
-        ],
-        "lastUpdated": 1798672720000,
-        "name": {
-          "en-US": "icon"
-        }
-      },
-      "versions": {
-        "2255e18a77a7bf3299bce09715490d213c8cafe7c6d41e2b2169340552e4eb3b": {
-          "added": 1798672720000,
-          "file": {
-            "name": "/icon.png",
-            "sha256": "2255e18a77a7bf3299bce09715490d213c8cafe7c6d41e2b2169340552e4eb3b",
-            "size": 3613935
-          },
-          "manifest": {
-            "versionName": "2255e18",
-            "versionCode": 0
-          }
-        }
-      }
-    },
     "com.amnix.allopay": {
       "metadata": {
         "added": 1798672718000,

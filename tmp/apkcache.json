@@ -1,0 +1,142 @@
+{
+  "METADATA_VERSION": 20002,
+  "allow_disabled_algorithms": false,
+  "allopay.apk": {
+    "hash": "c6599f0df9a9f3b6c3bb91f92ad841361f1b7c37b50df6be578ad909ae4ca2a6",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.INTERNET",
+        null
+      ],
+      [
+        "android.permission.CAMERA",
+        null
+      ],
+      [
+        "android.permission.POST_NOTIFICATIONS",
+        null
+      ],
+      [
+        "com.amnix.allopay.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "com.amnix.allopay",
+    "versionCode": 7,
+    "name": "AlloPay",
+    "versionName": "4.3",
+    "minSdkVersion": 24,
+    "targetSdkVersion": 34,
+    "sig": "0ddbf63f1f80790ec1b16d0846b66a77",
+    "signer": "387495723b4aad22420a87f2e7977d3a0ad7fbfeecff4501434bb04b71af78e3",
+    "size": 4349694,
+    "apkName": "allopay.apk",
+    "added": 1798672610.66855
+  },
+  "gridlauncher.apk": {
+    "hash": "aee95ae0f7a205029d2036e882c14b7e1cc456a50a8723c6ef1f10081eed5e11",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.INTERNET",
+        null
+      ],
+      [
+        "android.permission.ACCESS_COARSE_LOCATION",
+        null
+      ],
+      [
+        "android.permission.QUERY_ALL_PACKAGES",
+        null
+      ],
+      [
+        "android.permission.REQUEST_DELETE_PACKAGES",
+        null
+      ],
+      [
+        "com.amnix.gridlauncher.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "com.amnix.gridlauncher",
+    "versionCode": 15,
+    "name": "Grid Launcher",
+    "versionName": "2.2",
+    "minSdkVersion": 24,
+    "targetSdkVersion": 34,
+    "sig": "0ddbf63f1f80790ec1b16d0846b66a77",
+    "signer": "387495723b4aad22420a87f2e7977d3a0ad7fbfeecff4501434bb04b71af78e3",
+    "size": 1855679,
+    "apkName": "gridlauncher.apk",
+    "added": 1798672612.311041
+  },
+  "lecue.apk": {
+    "hash": "c6e3df818f06924562480fe4e45b0f81b9ec8825fe5f90f66e03483c20e0ed82",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.POST_NOTIFICATIONS",
+        null
+      ],
+      [
+        "android.permission.VIBRATE",
+        null
+      ],
+      [
+        "android.permission.SCHEDULE_EXACT_ALARM",
+        null
+      ],
+      [
+        "android.permission.USE_EXACT_ALARM",
+        null
+      ],
+      [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        null
+      ],
+      [
+        "com.amnix.lecue.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "com.amnix.lecue",
+    "versionCode": 9,
+    "name": "Lecue",
+    "versionName": "1.8",
+    "minSdkVersion": 24,
+    "targetSdkVersion": 34,
+    "sig": "0ddbf63f1f80790ec1b16d0846b66a77",
+    "signer": "387495723b4aad22420a87f2e7977d3a0ad7fbfeecff4501434bb04b71af78e3",
+    "size": 2475713,
+    "apkName": "lecue.apk",
+    "added": 1798672613.740948
+  },
+  "icon.png": {
+    "name": "icon",
+    "apkName": "icon.png",
+    "hash": "2255e18a77a7bf3299bce09715490d213c8cafe7c6d41e2b2169340552e4eb3b",
+    "hashType": "sha256",
+    "ipfsCIDv1": null,
+    "versionCode": 0,
+    "versionName": "2255e18",
+    "packageName": "2255e18a77a7bf3299bce09715490d213c8cafe7c6d41e2b2169340552e4eb3b",
+    "size": 3613935,
+    "added": 1798672613.906677
+  }
+}

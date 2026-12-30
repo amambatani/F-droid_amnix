@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1798672720000,
+    "timestamp": 1798674727000,
     "version": 20002,
     "name": "Amnix F-Droid Repo",
     "icon": "icon.png",
@@ -40,17 +40,6 @@
       ],
       "suggestedVersionCode": "2147483647",
       "license": "Unknown",
-      "name": "icon",
-      "added": 1798672720000,
-      "packageName": "2255e18a77a7bf3299bce09715490d213c8cafe7c6d41e2b2169340552e4eb3b",
-      "lastUpdated": 1798672720000
-    },
-    {
-      "categories": [
-        "F-droid_amnix"
-      ],
-      "suggestedVersionCode": "2147483647",
-      "license": "Unknown",
       "name": "Lecue",
       "added": 1798672720000,
       "packageName": "com.amnix.lecue",
@@ -58,17 +47,6 @@
     }
   ],
   "packages": {
-    "2255e18a77a7bf3299bce09715490d213c8cafe7c6d41e2b2169340552e4eb3b": [
-      {
-        "added": 1798672720000,
-        "apkName": "icon.png",
-        "hash": "2255e18a77a7bf3299bce09715490d213c8cafe7c6d41e2b2169340552e4eb3b",
-        "hashType": "sha256",
-        "packageName": "2255e18a77a7bf3299bce09715490d213c8cafe7c6d41e2b2169340552e4eb3b",
-        "size": 3613935,
-        "versionName": "2255e18"
-      }
-    ],
     "com.amnix.allopay": [
       {
         "added": 1798672718000,
