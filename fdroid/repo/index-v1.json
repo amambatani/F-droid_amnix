@@ -1,10 +1,10 @@
 {
   "repo": {
-    "timestamp": 1798675525000,
+    "timestamp": 1798678518000,
     "version": 20002,
     "name": "Amnix F-Droid Repo",
     "icon": "icon.png",
-    "address": "https://amambatani.github.io/F-droid_amnix/repo",
+    "address": "https://amambatani.github.io/F-droid_amnix/fdroid/repo",
     "description": "Self-hosted F-Droid repository for Amnix Android apps."
   },
   "requests": {

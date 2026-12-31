@@ -9,12 +9,12 @@
     "icon": {
       "en-US": {
         "name": "/icons/icon.png",
-        "sha256": "eac5d90c1c7345bf2727179133aac86808d441f418e292db6434edbe96544f5f",
-        "size": 845
+        "sha256": "684c2cab7778f0bbd699aebed4f906b1080f3d28c88e35246929b056818842b1",
+        "size": 781
       }
     },
-    "address": "https://amambatani.github.io/F-droid_amnix/repo",
-    "timestamp": 1798675525000,
+    "address": "https://amambatani.github.io/F-droid_amnix/fdroid/repo",
+    "timestamp": 1798678518000,
     "categories": {
       "F-droid_amnix": {
         "name": {

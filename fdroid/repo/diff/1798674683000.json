@@ -1,6 +1,13 @@
 {
   "repo": {
-    "timestamp": 1798675525000
+    "icon": {
+      "en-US": {
+        "sha256": "684c2cab7778f0bbd699aebed4f906b1080f3d28c88e35246929b056818842b1",
+        "size": 781
+      }
+    },
+    "address": "https://amambatani.github.io/F-droid_amnix/fdroid/repo",
+    "timestamp": 1798678518000
   },
   "packages": {
     "2255e18a77a7bf3299bce09715490d213c8cafe7c6d41e2b2169340552e4eb3b": null,
