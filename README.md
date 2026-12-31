@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="repo/icon.png" alt="Amnix F-Droid Repo Icon" width="128" height="128" />
+  <img src="fdroid/repo/icon.png" alt="Amnix F-Droid Repo Icon" width="128" height="128" />
   <h1>Amnix F-Droid Repo</h1>
   <p>Self-hosted F-Droid repository for Amnix Android apps.</p>
 
