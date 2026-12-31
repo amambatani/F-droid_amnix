@@ -14,7 +14,7 @@
       }
     },
     "address": "https://amambatani.github.io/F-droid_amnix/repo",
-    "timestamp": 1798674727000,
+    "timestamp": 1798675525000,
     "categories": {
       "F-droid_amnix": {
         "name": {
@@ -30,7 +30,10 @@
         "categories": [
           "F-droid_amnix"
         ],
+        "issueTracker": "https://github.com/amambatani/Allopay/issues",
         "lastUpdated": 1798672718000,
+        "sourceCode": "https://github.com/amambatani/Allopay",
+        "webSite": "https://github.com/amambatani/Allopay",
         "name": {
           "en-US": "AlloPay"
         },
@@ -80,7 +83,10 @@
         "categories": [
           "F-droid_amnix"
         ],
+        "issueTracker": "https://github.com/amambatani/Grid_Launcher/issues",
         "lastUpdated": 1798672719000,
+        "sourceCode": "https://github.com/amambatani/Grid_Launcher",
+        "webSite": "https://github.com/amambatani/Grid_Launcher",
         "name": {
           "en-US": "Grid Launcher"
         },
@@ -133,7 +139,10 @@
         "categories": [
           "F-droid_amnix"
         ],
+        "issueTracker": "https://github.com/amambatani/Lecue/issues",
         "lastUpdated": 1798672720000,
+        "sourceCode": "https://github.com/amambatani/Lecue",
+        "webSite": "https://github.com/amambatani/Lecue",
         "name": {
           "en-US": "Lecue"
         },

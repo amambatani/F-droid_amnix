@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1798674727000,
+    "timestamp": 1798675525000,
     "version": 20002,
     "name": "Amnix F-Droid Repo",
     "icon": "icon.png",
@@ -17,8 +17,11 @@
         "F-droid_amnix"
       ],
       "suggestedVersionCode": "2147483647",
+      "issueTracker": "https://github.com/amambatani/Allopay/issues",
       "license": "Unknown",
       "name": "AlloPay",
+      "sourceCode": "https://github.com/amambatani/Allopay",
+      "webSite": "https://github.com/amambatani/Allopay",
       "added": 1798672718000,
       "packageName": "com.amnix.allopay",
       "lastUpdated": 1798672718000
@@ -28,8 +31,11 @@
         "F-droid_amnix"
       ],
       "suggestedVersionCode": "2147483647",
+      "issueTracker": "https://github.com/amambatani/Grid_Launcher/issues",
       "license": "Unknown",
       "name": "Grid Launcher",
+      "sourceCode": "https://github.com/amambatani/Grid_Launcher",
+      "webSite": "https://github.com/amambatani/Grid_Launcher",
       "added": 1798672719000,
       "packageName": "com.amnix.gridlauncher",
       "lastUpdated": 1798672719000
@@ -39,8 +45,11 @@
         "F-droid_amnix"
       ],
       "suggestedVersionCode": "2147483647",
+      "issueTracker": "https://github.com/amambatani/Lecue/issues",
       "license": "Unknown",
       "name": "Lecue",
+      "sourceCode": "https://github.com/amambatani/Lecue",
+      "webSite": "https://github.com/amambatani/Lecue",
       "added": 1798672720000,
       "packageName": "com.amnix.lecue",
       "lastUpdated": 1798672720000

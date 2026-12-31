@@ -1,8 +1,29 @@
 {
   "repo": {
-    "timestamp": 1798674727000
+    "timestamp": 1798675525000
   },
   "packages": {
-    "2255e18a77a7bf3299bce09715490d213c8cafe7c6d41e2b2169340552e4eb3b": null
+    "2255e18a77a7bf3299bce09715490d213c8cafe7c6d41e2b2169340552e4eb3b": null,
+    "com.amnix.allopay": {
+      "metadata": {
+        "issueTracker": "https://github.com/amambatani/Allopay/issues",
+        "sourceCode": "https://github.com/amambatani/Allopay",
+        "webSite": "https://github.com/amambatani/Allopay"
+      }
+    },
+    "com.amnix.gridlauncher": {
+      "metadata": {
+        "issueTracker": "https://github.com/amambatani/Grid_Launcher/issues",
+        "sourceCode": "https://github.com/amambatani/Grid_Launcher",
+        "webSite": "https://github.com/amambatani/Grid_Launcher"
+      }
+    },
+    "com.amnix.lecue": {
+      "metadata": {
+        "issueTracker": "https://github.com/amambatani/Lecue/issues",
+        "sourceCode": "https://github.com/amambatani/Lecue",
+        "webSite": "https://github.com/amambatani/Lecue"
+      }
+    }
   }
 }

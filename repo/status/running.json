@@ -8,20 +8,22 @@
     "--pretty"
   ],
   "disabled": [],
-  "endTimestamp": 1798674734708,
+  "endTimestamp": 1798675533726,
   "failedBuilds": {},
   "fdroiddata": {
     "commitId": "1732493fb4ea9f20841aa84af540c2b1b9add3dc",
     "isDirty": true,
     "modifiedFiles": [
       ".github/workflows/build-repo.yml",
-      "config.yml"
+      "config.yml",
+      "repo/icon.png"
     ],
     "untrackedFiles": [
       "metadata/com.amnix.allopay.yml",
       "metadata/com.amnix.gridlauncher.yml",
       "metadata/com.amnix.lecue.yml",
       "repo/diff/1798672720000.json",
+      "repo/diff/1798674683000.json",
       "repo/entry.jar",
       "repo/entry.json",
       "repo/icons/icon.png",
@@ -37,7 +39,8 @@
       "repo/status/update.json",
       "tmp/apkcache.json",
       "tmp/repo_1798672720000.json",
-      "tmp/repo_1798674683000.json"
+      "tmp/repo_1798674683000.json",
+      "tmp/repo_1798674727000.json"
     ]
   },
   "jarsigner": "/usr/lib/jvm/default-java/bin/jarsigner",
@@ -58,14 +61,14 @@
     "com.amnix.lecue"
   ],
   "stages": {
-    "delete_disabled_builds": 1798674727200,
-    "index.make repo": 1798674727225,
-    "prepare_apps repo": 1798674727221,
-    "process_apks": 1798674727200,
-    "read_added_date_from_all_apks": 1798674727220,
-    "remove_apks": 1798674727219,
-    "scan_repo_files": 1798674727203
+    "delete_disabled_builds": 1798675525115,
+    "index.make repo": 1798675525127,
+    "prepare_apps repo": 1798675525123,
+    "process_apks": 1798675525115,
+    "read_added_date_from_all_apks": 1798675525122,
+    "remove_apks": 1798675525120,
+    "scan_repo_files": 1798675525118
   },
-  "startTimestamp": 1798663926000,
+  "startTimestamp": 1798664724000,
   "subcommand": "update"
 }
