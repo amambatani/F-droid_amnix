@@ -1,0 +1,5 @@
+fdroid/tmp/
+fdroid/srclibs/
+*.keystore
+*.jks
+tmp/
