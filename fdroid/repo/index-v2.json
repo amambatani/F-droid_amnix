@@ -9,8 +9,8 @@
     "icon": {
       "en-US": {
         "name": "/icons/icon.png",
-        "sha256": "684c2cab7778f0bbd699aebed4f906b1080f3d28c88e35246929b056818842b1",
-        "size": 781
+        "sha256": "e62fa4bda2d482b3a34fdf76f17fb32bac5a6257f438fb4f04d076c64ea41fdd",
+        "size": 107375
       }
     },
     "address": "https://amambatani.github.io/F-droid_amnix/fdroid/repo",
