@@ -5,7 +5,9 @@ on:
     branches: [ main ]
     paths:
       - 'fdroid/repo/**'
-      - 'config.yml'
+      - 'fdroid/config.yml'
+      - 'fdroid/icon.png'
+      - 'fdroid/metadata/**'
       - '.github/workflows/build-repo.yml'
   workflow_dispatch:
 
@@ -20,6 +22,31 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
+
+      - name: Install fdroidserver
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fdroidserver
+
+      - name: Configure keystore and build F-Droid index
+        env:
+          FDROID_KEYSTORE_BASE64: ${{ secrets.FDROID_KEYSTORE_BASE64 }}
+          FDROID_KEYSTORE_PASS: ${{ secrets.FDROID_KEYSTORE_PASS }}
+          FDROID_KEY_PASS: ${{ secrets.FDROID_KEY_PASS }}
+          FDROID_KEY_ALIAS: ${{ secrets.FDROID_KEY_ALIAS }}
+        run: |
+          echo "$FDROID_KEYSTORE_BASE64" | base64 -d > fdroid/keystore.jks
+          chmod 600 fdroid/keystore.jks
+          cat <<EOF >> fdroid/config.yml
+          keystore: keystore.jks
+          repo_keyalias: $FDROID_KEY_ALIAS
+          keystorepass: $FDROID_KEYSTORE_PASS
+          keypass: $FDROID_KEY_PASS
+          EOF
+          chmod 600 fdroid/config.yml
+          cd fdroid
+          fdroid update --create-metadata
+          rm -f keystore.jks
 
       - name: Prepare public dir
         run: |
