@@ -3,8 +3,8 @@
   "version": 20002,
   "index": {
     "name": "/index-v2.json",
-    "sha256": "fe0ef4ecd1a2933e69a0305cc8f7e285fe9cc525482266bd6b042ac16f89bd6f",
-    "size": 6020,
+    "sha256": "d2cec00d418e7d322514e2fc8094711a8bdb47307fb503f0a9d692124e3b1fdb",
+    "size": 6023,
     "numPackages": 3
   },
   "diffs": {
