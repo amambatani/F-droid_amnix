@@ -8,7 +8,7 @@
     "--pretty"
   ],
   "disabled": [],
-  "endTimestamp": 1798679969128,
+  "endTimestamp": 1798695171723,
   "failedBuilds": {},
   "fdroiddata": {
     "commitId": "1732493fb4ea9f20841aa84af540c2b1b9add3dc",
@@ -48,6 +48,8 @@
       "metadata/com.amnix.allopay.yml",
       "metadata/com.amnix.gridlauncher.yml",
       "metadata/com.amnix.lecue.yml",
+      "repo/diff/1798672720000.json",
+      "repo/diff/1798674683000.json",
       "repo/diff/1798674727000.json",
       "repo/diff/1798675525000.json",
       "repo/diff/1798676687000.json",
@@ -58,8 +60,10 @@
       "repo/diff/1798679668000.json",
       "repo/diff/1798679770000.json",
       "repo/diff/1798679820000.json",
+      "repo/diff/1798679902000.json",
       "repo/entry.jar",
       "repo/entry.json",
+      "repo/grid_launcher.apk",
       "repo/icons-120/icon.png",
       "repo/icons-160/icon.png",
       "repo/icons-240/icon.png",
@@ -75,11 +79,9 @@
       "repo/index.jar",
       "repo/index.png",
       "repo/index.xml",
-      "repo/repo",
       "repo/status/running.json",
       "repo/status/update.json",
       "tmp/apkcache.json",
-      "tmp/repo_1798674727000.json",
       "tmp/repo_1798675525000.json",
       "tmp/repo_1798676687000.json",
       "tmp/repo_1798678391000.json",
@@ -89,7 +91,8 @@
       "tmp/repo_1798679668000.json",
       "tmp/repo_1798679770000.json",
       "tmp/repo_1798679820000.json",
-      "tmp/repo_1798679902000.json"
+      "tmp/repo_1798679902000.json",
+      "tmp/repo_1798679959000.json"
     ]
   },
   "jarsigner": "/usr/lib/jvm/default-java/bin/jarsigner",
@@ -110,14 +113,14 @@
     "com.amnix.lecue"
   ],
   "stages": {
-    "delete_disabled_builds": 1798679959533,
-    "index.make repo": 1798679959575,
-    "prepare_apps repo": 1798679959568,
-    "process_apks": 1798679959534,
-    "read_added_date_from_all_apks": 1798679959567,
-    "remove_apks": 1798679959553,
-    "scan_repo_files": 1798679959548
+    "delete_disabled_builds": 1798695156941,
+    "index.make repo": 1798695163841,
+    "prepare_apps repo": 1798695163836,
+    "process_apks": 1798695156942,
+    "read_added_date_from_all_apks": 1798695163834,
+    "remove_apks": 1798695163832,
+    "scan_repo_files": 1798695163830
   },
-  "startTimestamp": 1798669159000,
+  "startTimestamp": 1798684355000,
   "subcommand": "update"
 }

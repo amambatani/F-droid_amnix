@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1798679959000,
+    "timestamp": 1798695163000,
     "version": 20002,
     "name": "Amnix F-Droid Repo",
     "icon": "icon.png",
@@ -38,7 +38,7 @@
       "webSite": "https://github.com/amambatani/Grid_Launcher",
       "added": 1798672719000,
       "packageName": "com.amnix.gridlauncher",
-      "lastUpdated": 1798672719000
+      "lastUpdated": 1798695161000
     },
     {
       "categories": [
@@ -91,6 +91,42 @@
       }
     ],
     "com.amnix.gridlauncher": [
+      {
+        "added": 1798695161000,
+        "apkName": "grid_launcher.apk",
+        "hash": "5b84619842335d67ba46dda151d36494ae656faa8ff525de0a8210df917e4a19",
+        "hashType": "sha256",
+        "minSdkVersion": 24,
+        "packageName": "com.amnix.gridlauncher",
+        "sig": "0ddbf63f1f80790ec1b16d0846b66a77",
+        "signer": "387495723b4aad22420a87f2e7977d3a0ad7fbfeecff4501434bb04b71af78e3",
+        "size": 1858235,
+        "targetSdkVersion": 34,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.ACCESS_COARSE_LOCATION",
+            null
+          ],
+          [
+            "android.permission.QUERY_ALL_PACKAGES",
+            null
+          ],
+          [
+            "android.permission.REQUEST_DELETE_PACKAGES",
+            null
+          ],
+          [
+            "com.amnix.gridlauncher.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 17,
+        "versionName": "2.3.1"
+      },
       {
         "added": 1798672719000,
         "apkName": "gridlauncher.apk",

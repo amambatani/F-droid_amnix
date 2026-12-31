@@ -14,7 +14,7 @@
       }
     },
     "address": "https://amambatani.github.io/F-droid_amnix/fdroid/repo",
-    "timestamp": 1798679959000,
+    "timestamp": 1798695163000,
     "categories": {
       "F-droid_amnix": {
         "name": {
@@ -84,7 +84,7 @@
           "F-droid_amnix"
         ],
         "issueTracker": "https://github.com/amambatani/Grid_Launcher/issues",
-        "lastUpdated": 1798672719000,
+        "lastUpdated": 1798695161000,
         "sourceCode": "https://github.com/amambatani/Grid_Launcher",
         "webSite": "https://github.com/amambatani/Grid_Launcher",
         "name": {
@@ -93,6 +93,44 @@
         "preferredSigner": "387495723b4aad22420a87f2e7977d3a0ad7fbfeecff4501434bb04b71af78e3"
       },
       "versions": {
+        "5b84619842335d67ba46dda151d36494ae656faa8ff525de0a8210df917e4a19": {
+          "added": 1798695161000,
+          "file": {
+            "name": "/grid_launcher.apk",
+            "sha256": "5b84619842335d67ba46dda151d36494ae656faa8ff525de0a8210df917e4a19",
+            "size": 1858235
+          },
+          "manifest": {
+            "versionName": "2.3.1",
+            "versionCode": 17,
+            "usesSdk": {
+              "minSdkVersion": 24,
+              "targetSdkVersion": 34
+            },
+            "signer": {
+              "sha256": [
+                "387495723b4aad22420a87f2e7977d3a0ad7fbfeecff4501434bb04b71af78e3"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_COARSE_LOCATION"
+              },
+              {
+                "name": "android.permission.QUERY_ALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.REQUEST_DELETE_PACKAGES"
+              },
+              {
+                "name": "com.amnix.gridlauncher.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
         "aee95ae0f7a205029d2036e882c14b7e1cc456a50a8723c6ef1f10081eed5e11": {
           "added": 1798672719000,
           "file": {
